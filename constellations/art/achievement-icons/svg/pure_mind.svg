@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="canvasBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#16223A"/>
+      <stop offset="100%" stop-color="#0A101D"/>
+    </radialGradient>
+    <radialGradient id="medallionBg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#225C5B"/>
+      <stop offset="58%" stop-color="#10242E"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#6EDBB6"/>
+      <stop offset="50%" stop-color="#3ECF9E"/>
+      <stop offset="100%" stop-color="#2C8C72"/>
+    </linearGradient>
+    
+    <linearGradient id="g9a" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#6BF0C3"/>
+      <stop offset="48%" stop-color="#299E79"/>
+      <stop offset="100%" stop-color="#1D6F55"/>
+    </linearGradient>
+    <linearGradient id="g9b" x1="0%" y1="10%" x2="100%" y2="90%">
+      <stop offset="0%" stop-color="#48C99B"/>
+      <stop offset="55%" stop-color="#1D6F55"/>
+      <stop offset="100%" stop-color="#114736"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full 512x512 Cosmic Backdrop -->
+  <rect width="512" height="512" fill="url(#canvasBg)"/>
+
+  <!-- Central Circular Medallion (r=226, completely safe inside Google Play's r=256 circle crop) -->
+  <circle cx="256" cy="262" r="228" fill="#04070F" fill-opacity="0.55"/>
+  <circle cx="256" cy="256" r="226" fill="url(#rimGrad)"/>
+  <circle cx="256" cy="256" r="214" fill="url(#medallionBg)"/>
+  <circle cx="256" cy="256" r="213" fill="none" stroke="#6EDBB6" stroke-width="1.8" stroke-opacity="0.35"/>
+
+  <!-- Subtle Astronomical Inner Guide Circle -->
+  <circle cx="256" cy="256" r="174" fill="none" stroke="#3ECF9E" stroke-width="1.6" stroke-opacity="0.24"/>
+  <line x1="452.00" y1="256.00" x2="468.00" y2="256.00" stroke="#6EDBB6" stroke-width="3.5" stroke-opacity="0.75" stroke-linecap="round"/>
+<line x1="430.94" y1="357.00" x2="439.60" y2="362.00" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="357.00" y1="430.94" x2="362.00" y2="439.60" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="256.00" y1="452.00" x2="256.00" y2="468.00" stroke="#6EDBB6" stroke-width="3.5" stroke-opacity="0.75" stroke-linecap="round"/>
+<line x1="155.00" y1="430.94" x2="150.00" y2="439.60" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="81.06" y1="357.00" x2="72.40" y2="362.00" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="60.00" y1="256.00" x2="44.00" y2="256.00" stroke="#6EDBB6" stroke-width="3.5" stroke-opacity="0.75" stroke-linecap="round"/>
+<line x1="81.06" y1="155.00" x2="72.40" y2="150.00" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="155.00" y1="81.06" x2="150.00" y2="72.40" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="256.00" y1="60.00" x2="256.00" y2="44.00" stroke="#6EDBB6" stroke-width="3.5" stroke-opacity="0.75" stroke-linecap="round"/>
+<line x1="357.00" y1="81.06" x2="362.00" y2="72.40" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="430.94" y1="155.00" x2="439.60" y2="150.00" stroke="#6EDBB6" stroke-width="2.0" stroke-opacity="0.4" stroke-linecap="round"/>
+  <path d="M 107.00,126.00 L 99.72,127.72 L 98.00,135.00 L 96.28,127.72 L 89.00,126.00 L 96.28,124.28 L 98.00,117.00 L 99.72,124.28 Z" fill="#82E0C0" fill-opacity="0.75"/>
+<path d="M 423.00,386.00 L 415.72,387.72 L 414.00,395.00 L 412.28,387.72 L 405.00,386.00 L 412.28,384.28 L 414.00,377.00 L 415.72,384.28 Z" fill="#82E0C0" fill-opacity="0.75"/>
+<path d="M 404.50,114.00 L 399.24,115.24 L 398.00,120.50 L 396.76,115.24 L 391.50,114.00 L 396.76,112.76 L 398.00,107.50 L 399.24,112.76 Z" fill="#6EDBB6" fill-opacity="0.55"/>
+<path d="M 120.50,398.00 L 115.24,399.24 L 114.00,404.50 L 112.76,399.24 L 107.50,398.00 L 112.76,396.76 L 114.00,391.50 L 115.24,396.76 Z" fill="#6EDBB6" fill-opacity="0.55"/>
+
+  <!-- Achievement Specific Motif -->
+  
+    <g transform="rotate(45 256 256)">
+      
+    <g>
+      <path d="M 176.00,154.00 L 228.00,154.00 A 22.00,22.00 0 0 1 250.00,176.00 L 250.00,228.00 A 22.00,22.00 0 0 1 228.00,250.00 L 176.00,250.00 A 22.00,22.00 0 0 1 154.00,228.00 L 154.00,176.00 A 22.00,22.00 0 0 1 176.00,154.00 Z" transform="translate(0,12.0)" fill="#040711" fill-opacity="0.46"/>
+      <path d="M 176.00,154.00 L 228.00,154.00 A 22.00,22.00 0 0 1 250.00,176.00 L 250.00,228.00 A 22.00,22.00 0 0 1 228.00,250.00 L 176.00,250.00 A 22.00,22.00 0 0 1 154.00,228.00 L 154.00,176.00 A 22.00,22.00 0 0 1 176.00,154.00 Z" transform="translate(0,6.0)" fill="#0D3628"/>
+      <path d="M 176.00,154.00 L 228.00,154.00 A 22.00,22.00 0 0 1 250.00,176.00 L 250.00,228.00 A 22.00,22.00 0 0 1 228.00,250.00 L 176.00,250.00 A 22.00,22.00 0 0 1 154.00,228.00 L 154.00,176.00 A 22.00,22.00 0 0 1 176.00,154.00 Z" fill="url(#g9a)" stroke="#97F7D6" stroke-width="3.2" stroke-linejoin="round"/>
+    </g>
+      
+    <g>
+      <path d="M 284.00,262.00 L 336.00,262.00 A 22.00,22.00 0 0 1 358.00,284.00 L 358.00,336.00 A 22.00,22.00 0 0 1 336.00,358.00 L 284.00,358.00 A 22.00,22.00 0 0 1 262.00,336.00 L 262.00,284.00 A 22.00,22.00 0 0 1 284.00,262.00 Z" transform="translate(0,12.0)" fill="#040711" fill-opacity="0.46"/>
+      <path d="M 284.00,262.00 L 336.00,262.00 A 22.00,22.00 0 0 1 358.00,284.00 L 358.00,336.00 A 22.00,22.00 0 0 1 336.00,358.00 L 284.00,358.00 A 22.00,22.00 0 0 1 262.00,336.00 L 262.00,284.00 A 22.00,22.00 0 0 1 284.00,262.00 Z" transform="translate(0,6.0)" fill="#0D3628"/>
+      <path d="M 284.00,262.00 L 336.00,262.00 A 22.00,22.00 0 0 1 358.00,284.00 L 358.00,336.00 A 22.00,22.00 0 0 1 336.00,358.00 L 284.00,358.00 A 22.00,22.00 0 0 1 262.00,336.00 L 262.00,284.00 A 22.00,22.00 0 0 1 284.00,262.00 Z" fill="url(#g9a)" stroke="#97F7D6" stroke-width="3.2" stroke-linejoin="round"/>
+    </g>
+      
+    <g>
+      <path d="M 284.00,154.00 L 336.00,154.00 A 22.00,22.00 0 0 1 358.00,176.00 L 358.00,228.00 A 22.00,22.00 0 0 1 336.00,250.00 L 284.00,250.00 A 22.00,22.00 0 0 1 262.00,228.00 L 262.00,176.00 A 22.00,22.00 0 0 1 284.00,154.00 Z" transform="translate(0,12.0)" fill="#040711" fill-opacity="0.46"/>
+      <path d="M 284.00,154.00 L 336.00,154.00 A 22.00,22.00 0 0 1 358.00,176.00 L 358.00,228.00 A 22.00,22.00 0 0 1 336.00,250.00 L 284.00,250.00 A 22.00,22.00 0 0 1 262.00,228.00 L 262.00,176.00 A 22.00,22.00 0 0 1 284.00,154.00 Z" transform="translate(0,6.0)" fill="#0A2B20"/>
+      <path d="M 284.00,154.00 L 336.00,154.00 A 22.00,22.00 0 0 1 358.00,176.00 L 358.00,228.00 A 22.00,22.00 0 0 1 336.00,250.00 L 284.00,250.00 A 22.00,22.00 0 0 1 262.00,228.00 L 262.00,176.00 A 22.00,22.00 0 0 1 284.00,154.00 Z" fill="url(#g9b)" stroke="#6CE3B9" stroke-width="3.2" stroke-linejoin="round"/>
+    </g>
+      
+    <g>
+      <path d="M 176.00,262.00 L 228.00,262.00 A 22.00,22.00 0 0 1 250.00,284.00 L 250.00,336.00 A 22.00,22.00 0 0 1 228.00,358.00 L 176.00,358.00 A 22.00,22.00 0 0 1 154.00,336.00 L 154.00,284.00 A 22.00,22.00 0 0 1 176.00,262.00 Z" transform="translate(0,12.0)" fill="#040711" fill-opacity="0.46"/>
+      <path d="M 176.00,262.00 L 228.00,262.00 A 22.00,22.00 0 0 1 250.00,284.00 L 250.00,336.00 A 22.00,22.00 0 0 1 228.00,358.00 L 176.00,358.00 A 22.00,22.00 0 0 1 154.00,336.00 L 154.00,284.00 A 22.00,22.00 0 0 1 176.00,262.00 Z" transform="translate(0,6.0)" fill="#0A2B20"/>
+      <path d="M 176.00,262.00 L 228.00,262.00 A 22.00,22.00 0 0 1 250.00,284.00 L 250.00,336.00 A 22.00,22.00 0 0 1 228.00,358.00 L 176.00,358.00 A 22.00,22.00 0 0 1 154.00,336.00 L 154.00,284.00 A 22.00,22.00 0 0 1 176.00,262.00 Z" fill="url(#g9b)" stroke="#6CE3B9" stroke-width="3.2" stroke-linejoin="round"/>
+    </g>
+    </g>
+    <circle cx="256.00" cy="168.50" r="16.00" fill="#050914" fill-opacity="0.42"/>
+<circle cx="256.00" cy="166.00" r="16.00" fill="#F7FAFF"/>
+<circle cx="256.00" cy="166.00" r="12.00" fill="#0D1526"/>
+<path d="M 264.80,166.00 L 257.92,167.92 L 256.00,174.80 L 254.08,167.92 L 247.20,166.00 L 254.08,164.08 L 256.00,157.20 L 257.92,164.08 Z" fill="#7BF2C9"/>
+    <circle cx="256.00" cy="348.50" r="16.00" fill="#050914" fill-opacity="0.42"/>
+<circle cx="256.00" cy="346.00" r="16.00" fill="#F7FAFF"/>
+<circle cx="256.00" cy="346.00" r="12.00" fill="#0D1526"/>
+<path d="M 264.80,346.00 L 257.92,347.92 L 256.00,354.80 L 254.08,347.92 L 247.20,346.00 L 254.08,344.08 L 256.00,337.20 L 257.92,344.08 Z" fill="#7BF2C9"/>
+    <circle cx="166.00" cy="258.50" r="16.00" fill="#050914" fill-opacity="0.42"/>
+<circle cx="166.00" cy="256.00" r="16.00" fill="#F7FAFF"/>
+<circle cx="166.00" cy="256.00" r="12.00" fill="#0D1526"/>
+<path d="M 174.80,256.00 L 167.92,257.92 L 166.00,264.80 L 164.08,257.92 L 157.20,256.00 L 164.08,254.08 L 166.00,247.20 L 167.92,254.08 Z" fill="#7BF2C9"/>
+    <circle cx="346.00" cy="258.50" r="16.00" fill="#050914" fill-opacity="0.42"/>
+<circle cx="346.00" cy="256.00" r="16.00" fill="#F7FAFF"/>
+<circle cx="346.00" cy="256.00" r="12.00" fill="#0D1526"/>
+<path d="M 354.80,256.00 L 347.92,257.92 L 346.00,264.80 L 344.08,257.92 L 337.20,256.00 L 344.08,254.08 L 346.00,247.20 L 347.92,254.08 Z" fill="#7BF2C9"/>
+    <circle cx="256.00" cy="256.00" r="44.40" fill="#8FFAD6" fill-opacity="0.28"/>
+<circle cx="256.00" cy="258.50" r="30.00" fill="#050914" fill-opacity="0.42"/>
+<circle cx="256.00" cy="256.00" r="30.00" fill="#F7FAFF"/>
+<circle cx="256.00" cy="256.00" r="22.50" fill="#0D1526"/>
+<path d="M 272.50,256.00 L 259.61,259.61 L 256.00,272.50 L 252.39,259.61 L 239.50,256.00 L 252.39,252.39 L 256.00,239.50 L 259.61,252.39 Z" fill="#8FFAD6"/>
+</svg>

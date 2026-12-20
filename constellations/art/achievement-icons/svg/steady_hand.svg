@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="canvasBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#16223A"/>
+      <stop offset="100%" stop-color="#0A101D"/>
+    </radialGradient>
+    <radialGradient id="medallionBg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#605D44"/>
+      <stop offset="58%" stop-color="#333635"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#F8DE84"/>
+      <stop offset="50%" stop-color="#F5D35B"/>
+      <stop offset="100%" stop-color="#A38F46"/>
+    </linearGradient>
+    
+    <linearGradient id="g14" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FAEBAE"/>
+      <stop offset="52%" stop-color="#F7DF80"/>
+      <stop offset="100%" stop-color="#BCAB68"/>
+    </linearGradient>
+    <linearGradient id="g14nib" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFADC"/>
+      <stop offset="52%" stop-color="#FFF5C0"/>
+      <stop offset="100%" stop-color="#BFB996"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full 512x512 Cosmic Backdrop -->
+  <rect width="512" height="512" fill="url(#canvasBg)"/>
+
+  <!-- Central Circular Medallion (r=226, completely safe inside Google Play's r=256 circle crop) -->
+  <circle cx="256" cy="262" r="228" fill="#04070F" fill-opacity="0.55"/>
+  <circle cx="256" cy="256" r="226" fill="url(#rimGrad)"/>
+  <circle cx="256" cy="256" r="214" fill="url(#medallionBg)"/>
+  <circle cx="256" cy="256" r="213" fill="none" stroke="#F8DE84" stroke-width="1.8" stroke-opacity="0.35"/>
+
+  <!-- Subtle Astronomical Inner Guide Circle -->
+  <circle cx="256" cy="256" r="174" fill="none" stroke="#F5D35B" stroke-width="1.6" stroke-opacity="0.24"/>
+  
+  <path d="M 107.00,126.00 L 99.72,127.72 L 98.00,135.00 L 96.28,127.72 L 89.00,126.00 L 96.28,124.28 L 98.00,117.00 L 99.72,124.28 Z" fill="#F8E294" fill-opacity="0.75"/>
+<path d="M 423.00,386.00 L 415.72,387.72 L 414.00,395.00 L 412.28,387.72 L 405.00,386.00 L 412.28,384.28 L 414.00,377.00 L 415.72,384.28 Z" fill="#F8E294" fill-opacity="0.75"/>
+<path d="M 404.50,114.00 L 399.24,115.24 L 398.00,120.50 L 396.76,115.24 L 391.50,114.00 L 396.76,112.76 L 398.00,107.50 L 399.24,112.76 Z" fill="#F8DE84" fill-opacity="0.55"/>
+<path d="M 120.50,398.00 L 115.24,399.24 L 114.00,404.50 L 112.76,399.24 L 107.50,398.00 L 112.76,396.76 L 114.00,391.50 L 115.24,396.76 Z" fill="#F8DE84" fill-opacity="0.55"/>
+
+  <!-- Achievement Specific Motif -->
+  
+    
+    <g>
+      <path d="M 164.00,212.00 L 284.00,212.00 A 32.00,32.00 0 0 1 316.00,244.00 L 316.00,334.00 A 32.00,32.00 0 0 1 284.00,366.00 L 164.00,366.00 A 32.00,32.00 0 0 1 132.00,334.00 L 132.00,244.00 A 32.00,32.00 0 0 1 164.00,212.00 Z" transform="translate(0,14.5)" fill="#040711" fill-opacity="0.46"/>
+      <path d="M 164.00,212.00 L 284.00,212.00 A 32.00,32.00 0 0 1 316.00,244.00 L 316.00,334.00 A 32.00,32.00 0 0 1 284.00,366.00 L 164.00,366.00 A 32.00,32.00 0 0 1 132.00,334.00 L 132.00,244.00 A 32.00,32.00 0 0 1 164.00,212.00 Z" transform="translate(0,8.5)" fill="#9E8227"/>
+      <path d="M 164.00,212.00 L 284.00,212.00 A 32.00,32.00 0 0 1 316.00,244.00 L 316.00,334.00 A 32.00,32.00 0 0 1 284.00,366.00 L 164.00,366.00 A 32.00,32.00 0 0 1 132.00,334.00 L 132.00,244.00 A 32.00,32.00 0 0 1 164.00,212.00 Z" fill="url(#g14)" stroke="#FAEBAE" stroke-width="3.2" stroke-linejoin="round"/>
+    </g>
+    <!-- Crisp drawn constellation trace emerging on the tile -->
+    <path d="M 176,320 L 224,289 L 272,258" fill="none" stroke="#151E30" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round" stroke-opacity="0.65"/>
+    <circle cx="224.00" cy="289.00" r="41.44" fill="#F7DF80" fill-opacity="0.28"/>
+<circle cx="224.00" cy="291.50" r="28.00" fill="#050914" fill-opacity="0.42"/>
+<circle cx="224.00" cy="289.00" r="28.00" fill="#F7FAFF"/>
+<circle cx="224.00" cy="289.00" r="21.00" fill="#0D1526"/>
+<path d="M 239.40,289.00 L 227.37,292.37 L 224.00,304.40 L 220.63,292.37 L 208.60,289.00 L 220.63,285.63 L 224.00,273.60 L 227.37,285.63 Z" fill="#F7DF80"/>
+    <!-- Precision drafting nib tilted at 34 deg touching (266, 262) -->
+    <g transform="translate(264, 262) rotate(34)">
+      <path d="M -32,-154 L 32,-154 L 46,-82 L 0,0 L -46,-82 Z" transform="translate(4, 10)" fill="#050914" fill-opacity="0.44"/>
+      <path d="M -32,-154 L 32,-154 L 46,-82 L 0,0 L -46,-82 Z" fill="url(#g14nib)" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round"/>
+      <path d="M -28.00,-178.00 L 28.00,-178.00 A 10.00,10.00 0 0 1 38.00,-168.00 L 38.00,-162.00 A 10.00,10.00 0 0 1 28.00,-152.00 L -28.00,-152.00 A 10.00,10.00 0 0 1 -38.00,-162.00 L -38.00,-168.00 A 10.00,10.00 0 0 1 -28.00,-178.00 Z" fill="#CFA93C" stroke="#FFF7D1" stroke-width="2.5"/>
+      <line x1="0" y1="-68" x2="0" y2="-4" stroke="#151E30" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="0" cy="-76" r="9.5" fill="#151E30"/>
+    </g>
+</svg>
