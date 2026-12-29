@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#040711" />
+    <meta name="color-scheme" content="dark" />
+    <title>Marcan Games · Studio Splash Preview</title>
+    <link rel="stylesheet" href="./studioSplash.css" />
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, BlinkMacSystemFont,
+          'Segoe UI', sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: #070b17;
+        color: #f4f1ea;
+      }
+
+      .stage {
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 20px 120px;
+        background:
+          radial-gradient(circle at 72% 22%, rgba(28, 240, 178, 0.12), transparent 52%),
+          radial-gradient(circle at 24% 80%, rgba(143, 76, 255, 0.14), transparent 55%),
+          #070b17;
+        text-align: center;
+      }
+
+      .stage__card {
+        width: min(560px, 100%);
+        padding: 28px;
+        border-radius: 20px;
+        background: rgba(12, 18, 36, 0.82);
+        border: 1px solid rgba(244, 241, 234, 0.12);
+        box-shadow: 0 24px 60px rgba(2, 4, 12, 0.55);
+        backdrop-filter: blur(14px);
+      }
+
+      .stage__eyebrow {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.28em;
+        text-transform: uppercase;
+        color: #1cf0b2;
+        margin: 0 0 10px;
+      }
+
+      .stage__title {
+        font-size: 24px;
+        font-weight: 700;
+        margin: 0 0 8px;
+        letter-spacing: -0.02em;
+      }
+
+      .stage__desc {
+        font-size: 14px;
+        line-height: 1.55;
+        color: rgba(244, 241, 234, 0.72);
+        margin: 0 0 22px;
+      }
+
+      .stage__code {
+        text-align: left;
+        margin: 18px 0 0;
+        padding: 14px 16px;
+        border-radius: 12px;
+        background: rgba(4, 7, 17, 0.85);
+        border: 1px solid rgba(244, 241, 234, 0.09);
+        font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+        font-size: 12px;
+        line-height: 1.5;
+        color: #d9e3f0;
+        overflow-x: auto;
+        white-space: pre;
+      }
+
+      .dock {
+        position: fixed;
+        left: 50%;
+        bottom: max(16px, env(safe-area-inset-bottom, 16px));
+        transform: translateX(-50%);
+        z-index: 960;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: min(760px, calc(100vw - 24px));
+        padding: 10px 12px;
+        border-radius: 16px;
+        background: rgba(8, 12, 24, 0.82);
+        border: 1px solid rgba(244, 241, 234, 0.14);
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(14px);
+        transition: opacity 220ms ease;
+      }
+
+      .dock--subtle {
+        opacity: 0.92;
+      }
+
+      .btn,
+      .select {
+        appearance: none;
+        border: 1px solid rgba(244, 241, 234, 0.16);
+        background: rgba(244, 241, 234, 0.07);
+        color: #f4f1ea;
+        font: inherit;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 7px 12px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: background 140ms ease, border-color 140ms ease;
+      }
+
+      .btn:hover,
+      .select:hover {
+        background: rgba(244, 241, 234, 0.14);
+        border-color: rgba(244, 241, 234, 0.28);
+      }
+
+      .btn--primary {
+        background: rgba(28, 240, 178, 0.16);
+        border-color: rgba(28, 240, 178, 0.42);
+        color: #bffce8;
+      }
+
+      .btn--primary:hover {
+        background: rgba(28, 240, 178, 0.24);
+      }
+
+      .btn[aria-pressed='true'] {
+        background: rgba(143, 76, 255, 0.26);
+        border-color: rgba(143, 76, 255, 0.55);
+        color: #eadcff;
+      }
+
+      .control-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12px;
+        color: rgba(244, 241, 234, 0.78);
+        padding: 0 4px;
+      }
+
+      .control-label input[type='range'] {
+        width: 72px;
+        accent-color: #1cf0b2;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="stage">
+      <section class="stage__card" aria-labelledby="stage-title">
+        <p class="stage__eyebrow">Game Title / Home Screen Reached</p>
+        <h1 id="stage-title" class="stage__title">Marcan Games Studio Splash</h1>
+        <p class="stage__desc">
+          The intro splash completed and unmounted cleanly. Use the dock below to replay the
+          auto-dismiss startup flow, lock the live WebGL canvas open to inspect palettes, or copy
+          the configuration snippet.
+        </p>
+        <pre id="snippet-box" class="stage__code"></pre>
+      </section>
+    </main>
+
+    <nav class="dock dock--subtle" aria-label="Splash preview controls">
+      <button id="btn-replay" type="button" class="btn btn--primary">Replay Intro</button>
+      <button id="btn-hold" type="button" class="btn" aria-pressed="false">Hold Open</button>
+      <label class="control-label">
+        Palette
+        <select id="select-palette" class="select">
+          <option value="astral">Astral (Default)</option>
+          <option value="ember">Ember</option>
+          <option value="emerald">Emerald</option>
+          <option value="noir">Noir</option>
+        </select>
+      </label>
+      <label class="control-label">
+        Light
+        <input id="range-light" type="range" min="0.2" max="1.3" step="0.02" value="0.76" />
+      </label>
+      <label class="control-label">
+        Grain
+        <input id="range-grain" type="range" min="0" max="0.45" step="0.02" value="0.18" />
+      </label>
+      <button id="btn-parallax" type="button" class="btn" aria-pressed="false">Parallax</button>
+      <button id="btn-copy" type="button" class="btn">Copy React JSX</button>
+    </nav>
+
+    <script type="module">
+      import {
+        STUDIO_SPLASH_PALETTE_PRESETS,
+        mountStudioSplash,
+      } from './studioSplash.js';
+
+      const btnReplay = document.getElementById('btn-replay');
+      const btnHold = document.getElementById('btn-hold');
+      const btnParallax = document.getElementById('btn-parallax');
+      const btnCopy = document.getElementById('btn-copy');
+      const selectPalette = document.getElementById('select-palette');
+      const rangeLight = document.getElementById('range-light');
+      const rangeGrain = document.getElementById('range-grain');
+      const snippetBox = document.getElementById('snippet-box');
+
+      let activeSplash = null;
+      let holdMode = false;
+      let parallaxEnabled = false;
+      let paletteKey = 'astral';
+      let light = 0.76;
+      let grain = 0.18;
+
+      function currentPalette() {
+        return STUDIO_SPLASH_PALETTE_PRESETS[paletteKey] || STUDIO_SPLASH_PALETTE_PRESETS.astral;
+      }
+
+      function buildReactSnippet() {
+        const props = ['onComplete={() => setSplashVisible(false)}'];
+        if (paletteKey !== 'astral') {
+          const p = currentPalette();
+          props.push(
+            `palette={{ bgDark: '${p.bgDark}', bgLift: '${p.bgLift}', colorA: '${p.colorA}', colorB: '${p.colorB}', colorC: '${p.colorC}' }}`,
+          );
+        }
+        if (Math.abs(light - 0.76) > 0.005) {
+          props.push(`light={${light.toFixed(2)}}`);
+        }
+        if (Math.abs(grain - 0.18) > 0.005) {
+          props.push(`grain={${grain.toFixed(2)}}`);
+        }
+        if (parallaxEnabled) {
+          props.push('interactiveParallax');
+        }
+        return `<StudioSplash\n  ${props.join('\n  ')}\n/>`;
+      }
+
+      function updateSnippet() {
+        snippetBox.textContent = buildReactSnippet();
+      }
+
+      function launchSplash({ hold }) {
+        if (activeSplash) {
+          activeSplash.destroy();
+          activeSplash = null;
+        }
+        activeSplash = mountStudioSplash({
+          palette: currentPalette(),
+          light,
+          grain,
+          interactiveParallax: parallaxEnabled,
+          holdMs: hold ? null : 2150,
+          reducedHoldMs: hold ? null : 950,
+          skippable: !hold,
+          onComplete: () => {
+            activeSplash = null;
+          },
+        });
+      }
+
+      btnReplay.addEventListener('click', () => {
+        if (holdMode && activeSplash) {
+          activeSplash.replay({ holdMs: null });
+          return;
+        }
+        launchSplash({ hold: false });
+      });
+
+      btnHold.addEventListener('click', () => {
+        holdMode = !holdMode;
+        btnHold.setAttribute('aria-pressed', String(holdMode));
+        btnHold.textContent = holdMode ? 'Release Hold' : 'Hold Open';
+        if (holdMode) {
+          launchSplash({ hold: true });
+        } else if (activeSplash) {
+          activeSplash.dismiss();
+        }
+      });
+
+      btnParallax.addEventListener('click', () => {
+        parallaxEnabled = !parallaxEnabled;
+        btnParallax.setAttribute('aria-pressed', String(parallaxEnabled));
+        updateSnippet();
+        if (activeSplash) {
+          activeSplash.updateOptions({ interactiveParallax: parallaxEnabled });
+        }
+      });
+
+      selectPalette.addEventListener('change', () => {
+        paletteKey = selectPalette.value;
+        updateSnippet();
+        if (activeSplash) {
+          activeSplash.updateOptions({ palette: currentPalette() });
+        } else {
+          launchSplash({ hold: holdMode });
+        }
+      });
+
+      rangeLight.addEventListener('input', () => {
+        light = Number(rangeLight.value);
+        updateSnippet();
+        activeSplash?.updateOptions({ light });
+      });
+
+      rangeGrain.addEventListener('input', () => {
+        grain = Number(rangeGrain.value);
+        updateSnippet();
+        activeSplash?.updateOptions({ grain });
+      });
+
+      btnCopy.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(buildReactSnippet());
+          btnCopy.textContent = 'Copied!';
+          setTimeout(() => {
+            btnCopy.textContent = 'Copy React JSX';
+          }, 1400);
+        } catch {
+          btnCopy.textContent = 'See Card Snippet';
+        }
+      });
+
+      updateSnippet();
+      launchSplash({ hold: false });
+    </script>
+  </body>
+</html>

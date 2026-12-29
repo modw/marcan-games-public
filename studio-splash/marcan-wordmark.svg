@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -10 534 74" fill="none" role="img" aria-label="MARCAN">
+  <defs>
+    <linearGradient id="marcanWordmarkShade" x1="502" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e9fdf7" />
+      <stop offset="48%" stop-color="#f5f3ee" />
+      <stop offset="100%" stop-color="#dde2ec" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(0, 27) skewX(-12) translate(0, -27)" fill="url(#marcanWordmarkShade)">
+    <!-- M -->
+    <path
+      transform="translate(0, 0)"
+      d="M 0 0 H 23.5 L 45 30 L 66.5 0 H 90 V 54 H 74.5 V 16.5 L 50.5 49.5 H 39.5 L 15.5 16.5 V 54 H 0 Z"
+    />
+    <!-- A -->
+    <path
+      transform="translate(95, 0)"
+      d="M 29 0 H 49 L 78 54 H 60.75 L 55.1 43.5 H 28.6 L 34 33.5 H 49.7 L 39 13.6 L 17.25 54 H 0 Z"
+    />
+    <!-- R -->
+    <path
+      transform="translate(180, 0)"
+      fill-rule="evenodd"
+      d="M 0 0 H 54.5 A 17.75 17.75 0 0 1 57.5 35.24 L 74 54 H 55.5 L 40 35.5 H 15.5 V 54 H 0 Z M 15.5 10.5 V 25 H 50 A 7.25 7.25 0 0 0 50 10.5 Z"
+    />
+    <!-- C -->
+    <path
+      transform="translate(261, 0)"
+      d="M 21 -0.8 H 55 A 18.8 17.3 0 0 1 73.8 16.5 H 58.5 A 7 6.3 0 0 0 51.5 10.2 H 24.5 A 9 9 0 0 0 15.5 19.2 V 34.8 A 9 9 0 0 0 24.5 43.8 H 51.5 A 7 6.3 0 0 0 58.5 37.5 H 73.8 A 18.8 17.3 0 0 1 55 54.8 H 21 A 21 21 0 0 1 0 33.8 V 20.2 A 21 21 0 0 1 21 -0.8 Z"
+    />
+    <!-- A -->
+    <path
+      transform="translate(339, 0)"
+      d="M 29 0 H 49 L 78 54 H 60.75 L 55.1 43.5 H 28.6 L 34 33.5 H 49.7 L 39 13.6 L 17.25 54 H 0 Z"
+    />
+    <!-- N -->
+    <path
+      transform="translate(424, 0)"
+      d="M 0 0 H 19 L 62.5 37.5 V 0 H 78 V 54 H 59 L 15.5 16.5 V 54 H 0 Z"
+    />
+  </g>
+</svg>

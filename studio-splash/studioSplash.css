@@ -1,0 +1,167 @@
+/*
+ * Full-screen Marcan Games studio intro splash
+ * (WebGL domain-warped fBm light leaks + Canvas 2D fallback + split-lock wordmark motion)
+ *
+ * Custom properties (all optional):
+ *   --studio-splash-bg:       base background color (default: #040711)
+ *   --studio-splash-z-index:  overlay stacking order (default: 900)
+ *   --studio-splash-fade-ms:  exit fade duration (default: 450ms)
+ *   --studio-splash-font:     caption font stack (falls back to --font-ui, then geometric sans)
+ */
+
+.studio-splash {
+  position: fixed;
+  inset: 0;
+  z-index: var(--studio-splash-z-index, 900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--studio-splash-bg, #040711);
+  opacity: 1;
+  transition: opacity var(--studio-splash-fade-ms, 450ms) ease-out;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.studio-splash--contained {
+  position: absolute;
+}
+
+.studio-splash--exiting {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.studio-splash__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 1;
+}
+
+.studio-splash__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  box-sizing: border-box;
+  pointer-events: none;
+  transition: transform var(--studio-splash-fade-ms, 450ms) cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.studio-splash--exiting .studio-splash__content {
+  transform: scale(1.015);
+}
+
+.studio-splash__wordmark {
+  display: block;
+  width: min(82vw, 560px);
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 18px 42px rgba(2, 4, 12, 0.55));
+}
+
+.studio-splash__half-left,
+.studio-splash__half-right {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.studio-splash__half-left {
+  animation: studio-splash-lock-left 0.78s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+}
+
+.studio-splash__half-right {
+  animation: studio-splash-lock-right 0.78s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+}
+
+.studio-splash__caption {
+  margin-top: clamp(18px, 3vmin, 28px);
+  font-family: var(
+    --studio-splash-font,
+    var(--font-ui, 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif)
+  );
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.48em;
+  padding-left: 0.48em;
+  text-transform: uppercase;
+  color: rgba(244, 241, 234, 0.52);
+  opacity: 0;
+  transform: translateY(6px);
+  animation: studio-splash-caption-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.58s forwards;
+}
+
+@keyframes studio-splash-lock-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-88px);
+  }
+  18% {
+    opacity: 1;
+  }
+  66% {
+    opacity: 1;
+    transform: translateX(-4px);
+  }
+  79% {
+    opacity: 1;
+    transform: translateX(1.2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+@keyframes studio-splash-lock-right {
+  0% {
+    opacity: 0;
+    transform: translateX(88px);
+  }
+  18% {
+    opacity: 1;
+  }
+  66% {
+    opacity: 1;
+    transform: translateX(4px);
+  }
+  79% {
+    opacity: 1;
+    transform: translateX(-1.2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+@keyframes studio-splash-caption-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-splash__half-left,
+  .studio-splash__half-right,
+  .studio-splash__caption {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
