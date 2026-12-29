@@ -52,7 +52,7 @@ export function App() {
 
 ### Customizing Palette or Timings per Title
 
-By default, `StudioSplash` renders the studio **Astral** palette (`#040711` dark navy with mint `#1cf0b2`, violet `#8f4cff`, and magenta `#ff3d8b` light leaks). Any game can tint the light leaks to match its own art direction using hex strings or normalized `[r, g, b]` tuples:
+By default, `StudioSplash` renders the studio **Astral** palette (`#040711` dark navy with mint `#1cf0b2`, violet `#8f4cff`, and magenta `#ff3d8b` light leaks). Any game can tint the light leaks to match its own art direction using hex strings, normalized `[r, g, b]` tuples, or one of the built-in `STUDIO_SPLASH_PALETTE_PRESETS` (`astral`, `ember`, `emerald`, `noir`, `simetra`):
 
 ```tsx
 <StudioSplash
@@ -71,6 +71,21 @@ By default, `StudioSplash` renders the studio **Astral** palette (`#040711` dark
 />
 ```
 
+For **Simetra**'s Calibrated Aurora Obsidian palette (`#080A11` canvas, `#0E121E` well lift, `#47EBC9` emerald, `#4787EB` sapphire, `#EB4773` coral, subtle `grain={0.045}`):
+
+```tsx
+import {
+  StudioSplash,
+  STUDIO_SPLASH_PALETTE_PRESETS,
+} from './components/StudioSplash';
+
+<StudioSplash
+  palette={STUDIO_SPLASH_PALETTE_PRESETS.simetra}
+  grain={0.045}
+  onComplete={() => setSplashVisible(false)}
+/>
+```
+
 ---
 
 ## Quick Start: Vanilla JS / TypeScript / HTML5 Game Engines
@@ -85,7 +100,7 @@ import {
 
 const splash = mountStudioSplash({
   target: document.body,
-  palette: STUDIO_SPLASH_PALETTE_PRESETS.astral, // or .ember, .emerald, .noir, or custom hexes
+  palette: STUDIO_SPLASH_PALETTE_PRESETS.astral, // or .ember, .emerald, .noir, .simetra, or custom hexes
   onExitStart: () => {
     // Transition status bar / theme-color while the 450ms fade runs
   },

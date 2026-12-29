@@ -28,6 +28,46 @@ export interface StudioSplashPalette {
   colorC?: StudioSplashColorInput;
 }
 
+export const DEFAULT_STUDIO_SPLASH_PALETTE = Object.freeze({
+  bgDark: '#040711',
+  bgLift: '#0a1228',
+  colorA: '#1cf0b2',
+  colorB: '#8f4cff',
+  colorC: '#ff3d8b',
+});
+
+export const STUDIO_SPLASH_PALETTE_PRESETS = Object.freeze({
+  astral: DEFAULT_STUDIO_SPLASH_PALETTE,
+  ember: Object.freeze({
+    bgDark: '#0c0608',
+    bgLift: '#231019',
+    colorA: '#ffb84d',
+    colorB: '#ff5268',
+    colorC: '#8f4cff',
+  }),
+  emerald: Object.freeze({
+    bgDark: '#030b09',
+    bgLift: '#0a211c',
+    colorA: '#2df2b5',
+    colorB: '#16a4d8',
+    colorC: '#a2f56c',
+  }),
+  noir: Object.freeze({
+    bgDark: '#06070a',
+    bgLift: '#141821',
+    colorA: '#d9e3f0',
+    colorB: '#7a8ba6',
+    colorC: '#4d5b73',
+  }),
+  simetra: Object.freeze({
+    bgDark: '#080A11',
+    bgLift: '#0E121E',
+    colorA: '#47EBC9',
+    colorB: '#4787EB',
+    colorC: '#EB4773',
+  }),
+});
+
 export interface StudioSplashProps {
   /** Programmatically trigger the exit fade (e.g., on Android hardware back button). */
   dismissRequested?: boolean;

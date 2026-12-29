@@ -43,6 +43,13 @@ export const STUDIO_SPLASH_PALETTE_PRESETS = Object.freeze({
     colorB: '#7a8ba6',
     colorC: '#4d5b73',
   }),
+  simetra: Object.freeze({
+    bgDark: '#080A11',
+    bgLift: '#0E121E',
+    colorA: '#47EBC9',
+    colorB: '#4787EB',
+    colorC: '#EB4773',
+  }),
 });
 
 const SVG_NS = 'http://www.w3.org/2000/svg';

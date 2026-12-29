@@ -30,6 +30,7 @@ export declare const STUDIO_SPLASH_PALETTE_PRESETS: Readonly<{
   ember: typeof DEFAULT_STUDIO_SPLASH_PALETTE;
   emerald: typeof DEFAULT_STUDIO_SPLASH_PALETTE;
   noir: typeof DEFAULT_STUDIO_SPLASH_PALETTE;
+  simetra: typeof DEFAULT_STUDIO_SPLASH_PALETTE;
 }>;
 
 export interface CreateMarcanWordmarkOptions {
