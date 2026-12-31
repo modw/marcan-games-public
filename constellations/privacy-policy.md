@@ -10,8 +10,8 @@ When you download and use the Application with network features enabled, the App
 
 * Your device's Internet Protocol (IP) address and coarse, IP-derived approximate location (country/region)
 * Device and advertising identifiers (such as the Android Advertising ID and App Set ID)
-* Ad impressions, ad interactions, crash logs, performance diagnostics, and fraud-prevention signals (via Google AdMob)
-* Usage and session information (such as screens visited, time and date of use, time spent in the Application, and your mobile operating system)
+* Ad impressions, ad interactions, crash logs, performance diagnostics, and fraud-prevention signals (via Google AdMob and Firebase Crashlytics)
+* Usage, gameplay telemetry, and session information (such as screens visited, puzzle progress, solve times, hints used, backtracking actions, time and date of use, time spent in the Application, and your mobile operating system, via Google Analytics for Firebase)
 * **Optional Google Play Games Services data (only when signed in to Google Play Games):**
   * Your Google Play Games player identifier and display name, used to display your sign-in status and associate achievements and cloud saves with your profile
   * Unlocked achievements and incremental achievement progress
@@ -40,12 +40,14 @@ If you are a California resident, you have the right to know what personal infor
 
 ## Third Party Access
 
-The Service Provider does not operate custom backend servers storing player identities. Data processed for advertising, consent management, achievements, and cloud save is handled by Google's mobile platform SDKs in the ways described in this privacy statement.
+The Service Provider does not operate custom backend servers storing player identities. Data processed for advertising, consent management, analytics, crash diagnostics, achievements, and cloud save is handled by Google's mobile platform SDKs in the ways described in this privacy statement.
 
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
 * [Google Play Services](https://www.google.com/policies/privacy/)
 * [Google Play Games Services](https://policies.google.com/privacy)
+* [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
+* [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 * [AdMob](https://policies.google.com/technologies/partner-sites)
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
@@ -107,7 +109,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at marcan.app@gmail.com.
 
-This privacy policy is effective as of 2026-12-20.
+This privacy policy is effective as of 2026-12-31.
 
 ## Your Consent
 
