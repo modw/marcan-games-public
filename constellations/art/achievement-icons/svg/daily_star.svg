@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="canvasBg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#16223A"/>
+      <stop offset="100%" stop-color="#0A101D"/>
+    </radialGradient>
+    <radialGradient id="medallionBg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#6A4E4B"/>
+      <stop offset="58%" stop-color="#372B35"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#FFD4A3"/>
+      <stop offset="50%" stop-color="#F6A972"/>
+      <stop offset="100%" stop-color="#A66A4B"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFE4BD"/>
+      <stop offset="52%" stop-color="#F6AC76"/>
+      <stop offset="100%" stop-color="#C97C51"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0C8"/>
+      <stop offset="100%" stop-color="#F4C76E"/>
+    </linearGradient>
+    <radialGradient id="starFlare" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFEAB0" stop-opacity="0.52"/>
+      <stop offset="62%" stop-color="#F6A972" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F6A972" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE7A0" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#FFE7A0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFE7A0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Full 512x512 Cosmic Backdrop -->
+  <rect width="512" height="512" fill="url(#canvasBg)"/>
+
+  <!-- Central Circular Medallion (r=226, completely safe inside Google Play's r=256 circle crop) -->
+  <circle cx="256" cy="262" r="228" fill="#04070F" fill-opacity="0.55"/>
+  <circle cx="256" cy="256" r="226" fill="url(#rimGrad)"/>
+  <circle cx="256" cy="256" r="214" fill="url(#medallionBg)"/>
+  <circle cx="256" cy="256" r="213" fill="none" stroke="#FFD4A3" stroke-width="1.8" stroke-opacity="0.35"/>
+
+  <!-- Subtle Astronomical Inner Guide Circle -->
+  <circle cx="256" cy="256" r="174" fill="none" stroke="#F6A972" stroke-width="1.6" stroke-opacity="0.24"/>
+
+  <path d="M 107.00,126.00 L 99.72,127.72 L 98.00,135.00 L 96.28,127.72 L 89.00,126.00 L 96.28,124.28 L 98.00,117.00 L 99.72,124.28 Z" fill="#FFD9B0" fill-opacity="0.75"/>
+  <path d="M 423.00,386.00 L 415.72,387.72 L 414.00,395.00 L 412.28,387.72 L 405.00,386.00 L 412.28,384.28 L 414.00,377.00 L 415.72,384.28 Z" fill="#FFD9B0" fill-opacity="0.75"/>
+  <path d="M 404.50,114.00 L 399.24,115.24 L 398.00,120.50 L 396.76,115.24 L 391.50,114.00 L 396.76,112.76 L 398.00,107.50 L 399.24,112.76 Z" fill="#FFD4A3" fill-opacity="0.55"/>
+  <path d="M 120.50,398.00 L 115.24,399.24 L 114.00,404.50 L 112.76,399.24 L 107.50,398.00 L 112.76,396.76 L 114.00,391.50 L 115.24,396.76 Z" fill="#FFD4A3" fill-opacity="0.55"/>
+
+  <!-- Achievement Specific Motif: Celestial Daily Star Chart Calendar -->
+  <circle cx="256" cy="264" r="158" fill="url(#starFlare)"/>
+
+  <!-- Orbit Ring & Constellation Arc behind calendar -->
+  <circle cx="256" cy="256" r="136" fill="none" stroke="#FFD4A3" stroke-width="2.2" stroke-dasharray="6 8" stroke-opacity="0.45"/>
+
+  <!-- Tactile Daily Calendar Tile -->
+  <g>
+    <!-- Drop shadow -->
+    <rect x="148" y="168" width="216" height="202" rx="30" transform="translate(0,15)" fill="#040711" fill-opacity="0.48"/>
+    <!-- 3D bottom lip -->
+    <rect x="148" y="168" width="216" height="202" rx="30" transform="translate(0,9)" fill="#945537"/>
+    <!-- Card body -->
+    <rect x="148" y="168" width="216" height="202" rx="30" fill="url(#cardGrad)" stroke="#FFF0D6" stroke-width="3.2"/>
+    <!-- Night sky chart window inside calendar -->
+    <rect x="166" y="216" width="180" height="136" rx="18" fill="#101A2F" stroke="#FFE0B5" stroke-width="2" stroke-opacity="0.55"/>
+    <!-- Top calendar header band -->
+    <path d="M 178,168 L 334,168 A 30,30 0 0 1 364,198 L 364,210 L 148,210 L 148,198 A 30,30 0 0 1 178,168 Z" fill="url(#headerGrad)" stroke="#FFF6E0" stroke-width="2.5"/>
+    <!-- Calendar binding rings -->
+    <rect x="194" y="144" width="22" height="44" rx="11" fill="#0D1526" stroke="#FFF2CC" stroke-width="3.2"/>
+    <rect x="296" y="144" width="22" height="44" rx="11" fill="#0D1526" stroke="#FFF2CC" stroke-width="3.2"/>
+  </g>
+
+  <!-- Mini Constellation Lines inside the Daily Chart -->
+  <polyline points="196,316 226,262 256,284 294,252 322,302" fill="none" stroke="#FFE4A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.80"/>
+  <circle cx="196" cy="316" r="5.5" fill="#FFF3CC"/>
+  <circle cx="226" cy="262" r="5.5" fill="#FFF3CC"/>
+  <circle cx="294" cy="252" r="5.5" fill="#FFF3CC"/>
+  <circle cx="322" cy="302" r="5.5" fill="#FFF3CC"/>
+
+  <!-- Hero Lit Daily Star Pin at Center of Chart -->
+  <circle cx="256" cy="284" r="56" fill="url(#pinGlow)"/>
+  <circle cx="256" cy="286.5" r="31" fill="#050914" fill-opacity="0.45"/>
+  <circle cx="256" cy="284" r="31" fill="#F7FAFF"/>
+  <circle cx="256" cy="284" r="23" fill="#0D1526"/>
+  <path d="M 273.00,284.00 L 259.72,287.72 L 256.00,301.00 L 252.28,287.72 L 239.00,284.00 L 252.28,280.28 L 256.00,267.00 L 259.72,280.28 Z" fill="#FFE79A"/>
+</svg>
