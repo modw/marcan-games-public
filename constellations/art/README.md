@@ -29,4 +29,4 @@ Art assets for Constellations.
 | <img src="achievement-icons/png-512/true_symmetry.png" width="64"> | `true_symmetry` |
 | <img src="achievement-icons/png-512/flawless.png" width="64"> | `flawless` |
 | <img src="achievement-icons/png-512/unwavering.png" width="64"> | `unwavering` |
-| <img src="achievement-icons/png-512/hoarder.png" width="64"> | `hoarder` |
+| <img src="achievement-icons/png-512/daily_star.png" width="64"> | `daily_star` |
